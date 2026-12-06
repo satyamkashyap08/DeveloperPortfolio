@@ -43,7 +43,3 @@ Update the checkboxes as you complete each milestone.
 - [ ] Join a team project, coding event or beginner-friendly CTF.
 - [ ] Review this roadmap monthly.
 
-## Progress log
-| Date | What I learned or built | Next step |
-|---|---|---|
-| Add date | Add your progress | Add next action |
