@@ -92,3 +92,167 @@ This section demonstrates the use of Linux command-line tools for exploring and 
 - Checking memory and disk usage.
 - Exploring directories and file permissions.
 - Generating
+
+Q2 — Shell Scripting and Automation (CO2)
+
+This section demonstrates basic automation using Bash shell scripts.
+
+Key activities:
+
+Writing and executing shell scripts.
+
+Displaying system information automatically.
+
+Creating a demonstration backup.
+
+Generating compressed .tar.gz archives.
+
+Understanding script execution and file management.
+
+Tools: Bash, Linux Terminal.
+
+Q3 — Git Repository and API Interaction (CO3)
+
+This section demonstrates interaction with a public REST API using Python and storing the retrieved information in JSON format.
+
+Key activities:
+
+Sending HTTP GET requests.
+
+Interacting with the JSONPlaceholder public API.
+
+Processing JSON responses using Python.
+
+Saving API responses in a JSON file.
+
+Maintaining project files using Git and GitHub.
+
+API Endpoint:
+https://jsonplaceholder.typicode.com/posts/1
+
+Tools: Python, REST API, JSON, Git, GitHub.
+
+Q4 — Professional Developer Portfolio (CO4)
+
+This section focuses on professional development and career preparation.
+
+Key activities:
+
+Preparing a professional resume.
+
+Maintaining a LinkedIn profile.
+
+Maintaining a GitHub profile.
+
+Creating a structured learning roadmap.
+
+Documenting technical skills and future learning goals.
+
+Tools: Markdown, PDF, GitHub, LinkedIn.
+
+🛠️ Technologies and Tools Used
+
+Technology
+
+Purpose
+
+Linux
+
+Operating system and command-line practice
+
+Bash
+
+Shell scripting and automation
+
+Python
+
+API interaction and JSON processing
+
+Git
+
+Version control
+
+GitHub
+
+Repository hosting
+
+REST API
+
+Retrieving external data
+
+JSON
+
+Structured data storage
+
+Markdown
+
+Project documentation
+
+LinkedIn
+
+Professional networking
+
+📸 Project Evidence
+
+The Screenshots/ directory contains supporting screenshots of the practical work completed during the laboratory exercises.
+
+These screenshots demonstrate:
+
+Linux command execution.
+
+System information reports.
+
+Successful shell script execution.
+
+API requests and JSON responses.
+
+GitHub repository organisation.
+
+Professional portfolio documentation.
+
+📈 Learning Outcomes
+
+Through this project, I aim to develop practical knowledge and experience in:
+
+Working with Linux environments and command-line tools.
+
+Automating basic tasks through shell scripting.
+
+Understanding API communication and JSON data.
+
+Managing source code using Git and GitHub.
+
+Writing clear technical documentation.
+
+Building a professional developer profile.
+
+Planning future technical learning and skill development.
+
+🚀 Future Improvements
+
+Develop more advanced Python automation projects.
+
+Explore networking and cybersecurity fundamentals.
+
+Build projects using additional APIs.
+
+Improve Linux administration skills.
+
+Learn secure coding practices.
+
+Contribute to open-source projects.
+
+Expand the portfolio with practical projects and certifications.
+
+👨‍💻 About Me
+
+I am Satyam Kumar, a first-year B.Tech Computer Science and Engineering student specialising in Cyber Security at KR Mangalam University.
+
+I am interested in programming, web development, Linux systems, and cybersecurity. I enjoy learning new technologies, developing practical projects, and improving my technical skills through hands-on experience.
+
+Connect with me:
+
+GitHub: https://github.com/satyamkashyap08
+
+LinkedIn: https://www.linkedin.com/in/satyam-kumar-5b74b3419/
+
