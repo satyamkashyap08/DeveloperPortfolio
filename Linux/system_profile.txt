@@ -1,0 +1,47 @@
+LINUX SYSTEM PROFILE
+Generated: Sun Dec  6 13:55:27 IST 2026
+
+[USER]
+Nitesh
+uid=197609(Nitesh) gid=197121 groups=197121
+
+[HOSTNAME]
+DESKTOP-2F72AVS
+
+[OPERATING SYSTEM]
+MINGW64_NT-10.0-26200 DESKTOP-2F72AVS 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+
+[KERNEL]
+MINGW64_NT-10.0-26200 DESKTOP-2F72AVS 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+
+[UPTIME]
+bash: uptime: command not found
+
+[MEMORY]
+free unavailable
+
+[DISK]
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  475G  437G   39G  92% /
+
+[CURRENT DIRECTORY]
+/c/Users/Nitesh/Downloads/DeveloperPortfolio_Capstone
+
+[FILES]
+total 190K
+drwxr-xr-x 1 Nitesh 197121    0 Dec  6 13:55 ./
+drwxr-xr-x 1 Nitesh 197121    0 Dec  6 13:54 ../
+-rw-r--r-- 1 Nitesh 197121   47 Dec  6 08:22 .gitignore
+-rw-r--r-- 1 Nitesh 197121  141 Dec  6 08:22 ADD_LINKEDIN_SCREENSHOT_HERE.txt
+drwxr-xr-x 1 Nitesh 197121    0 Dec  6 13:55 Linux/
+-rw-r--r-- 1 Nitesh 197121  625 Dec  6 08:22 README.md
+-rwxr-xr-x 1 Nitesh 197121 1.1K Dec  6 08:22 api_client.py*
+-rwxr-xr-x 1 Nitesh 197121  529 Dec  6 08:22 backup_demo.sh*
+-rwxr-xr-x 1 Nitesh 197121  859 Dec  6 08:22 collect_system_profile.sh*
+-rw-r--r-- 1 Nitesh 197121 2.1K Dec  6 08:22 learning_roadmap.md
+-rw-r--r-- 1 Nitesh 197121  424 Dec  6 08:22 response.json
+-rw-r--r-- 1 Nitesh 197121 4.3K Dec  6 08:22 resume.pdf
+-rwxr-xr-x 1 Nitesh 197121  542 Dec  6 08:22 system_report.sh*
+
+[NETWORK]
+ip command unavailable
