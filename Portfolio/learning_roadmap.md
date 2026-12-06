@@ -3,8 +3,6 @@
 **Programme:** B.Tech CSE (Cyber Security)  
 **University:** KR Mangalam University | **Batch:** 2026–2030
 
-Update the checkboxes as you complete each milestone.
-
 ## Phase 1 — Programming foundations
 - [ ] Practise Python variables, data types, conditions and loops.
 - [ ] Learn functions, lists, dictionaries and file handling.
@@ -42,4 +40,3 @@ Update the checkboxes as you complete each milestone.
 - [ ] Publish project demos where practical.
 - [ ] Join a team project, coding event or beginner-friendly CTF.
 - [ ] Review this roadmap monthly.
-
